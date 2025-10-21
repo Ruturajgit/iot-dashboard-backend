@@ -1,0 +1,32 @@
+﻿{
+  "name": "iot-dashboard-backend",
+  "version": "1.0.0",
+  "description": "Backend for IoT Dashboard with AI predictions and Firebase Firestore",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2",
+    "firebase-admin": "^11.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "iot",
+    "dashboard",
+    "backend",
+    "ai",
+    "openai",
+    "firebase",
+    "firestore"
+  ],
+  "author": "Your Name",
+  "license": "ISC"
+}
